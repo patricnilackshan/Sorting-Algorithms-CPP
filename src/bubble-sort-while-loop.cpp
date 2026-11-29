@@ -1,4 +1,4 @@
-/* Bubble Sort - using for loop
+/* Bubble Sort - using do-while loop (stops early once no swaps occur)
 ** Worst Case Time Complexity - O(n^2)
 ** Stable (Order of duplicate entries do not change)
 */
@@ -27,4 +27,5 @@ int main(){
 
     //Print the sorted array
     for (int k:num){cout<<k<<" ";}
+    cout<<endl;
 }
