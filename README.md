@@ -35,8 +35,8 @@ A personal learning project that implements fundamental sorting algorithms from 
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/sorting-algorithms-cpp.git
-cd sorting-algorithms-cpp
+git clone https://github.com/patricnilackshan/Sorting-Algorithms-CPP.git
+cd Sorting-Algorithms-CPP
 g++ -std=c++11 -o merge_sort src/merge-sort.cpp
 ./merge_sort
 ```
@@ -58,7 +58,7 @@ The other programs print only the sorted array (`1 2 3 4 6`). To sort different 
 ## Project Structure
 
 ```
-sorting-algorithms-cpp/
+Sorting-Algorithms-CPP/
 ├── src/
 │   ├── bubble-sort-for-loop.cpp     # Bubble sort with nested for loops
 │   ├── bubble-sort-while-loop.cpp   # Bubble sort with do-while and swapped flag
